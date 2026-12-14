@@ -1,3 +1,4 @@
+
 {
   "meta": {
     "title": "Shivendra Singh Chauhan | Assistant Professor",
@@ -113,57 +114,43 @@
           "title": "Soil Mechanics",
           "description": "Fundamentals of soil behaviour and properties.",
           "link": "",
-          "tags": [
-            "Civil Engineering"
-          ]
+          "tags": ["Civil Engineering"]
         },
         {
           "title": "Advanced Soil Mechanics",
           "description": "Advanced concepts in soil mechanics.",
           "link": "",
-          "tags": [
-            "Civil Engineering"
-          ]
+          "tags": ["Civil Engineering"]
         },
         {
           "title": "Foundation Engineering",
           "description": "Design and analysis of foundations.",
           "link": "",
-          "tags": [
-            "Civil Engineering"
-          ]
+          "tags": ["Civil Engineering"]
         },
         {
           "title": "Geotechnical Engineering",
           "description": "Engineering properties of earth materials and their applications.",
           "link": "",
-          "tags": [
-            "Civil Engineering"
-          ]
+          "tags": ["Civil Engineering"]
         },
         {
           "title": "Ground Improvement Techniques",
           "description": "Methods for improving weak soils.",
           "link": "",
-          "tags": [
-            "Civil Engineering"
-          ]
+          "tags": ["Civil Engineering"]
         },
         {
           "title": "Pavement Engineering",
           "description": "Design and maintenance of pavements.",
           "link": "",
-          "tags": [
-            "Civil Engineering"
-          ]
+          "tags": ["Civil Engineering"]
         },
         {
           "title": "Engineering Geology",
           "description": "Geological principles applied to civil engineering.",
           "link": "",
-          "tags": [
-            "Civil Engineering"
-          ]
+          "tags": ["Civil Engineering"]
         }
       ]
     },
@@ -188,7 +175,7 @@
         },
         {
           "title": "Stabilization of Expansive Clayey Soil with Waste Ash and Terrasil for Pavement Applications",
-          "subtitle": "Nat. Acad. Sci. Lett. (2026)",
+          "subtitle": "National Academy Science Letters (2026)",
           "year": "2026",
           "link": "https://doi.org/10.1007/s40009-026-02168-w"
         },
@@ -200,7 +187,7 @@
         },
         {
           "title": "Enhancement in Properties of Soil Using Fly Ash and Terrasil",
-          "subtitle": "IGC 2024, Volume 2. IGC 2024. Lecture Notes in Civil Engineering, vol 708. Springer, Singapore.",
+          "subtitle": "IGC 2024, Volume 2. Lecture Notes in Civil Engineering, vol. 708. Springer, Singapore.",
           "year": "2024",
           "link": "https://doi.org/10.1007/978-981-96-7862-4_6"
         }
