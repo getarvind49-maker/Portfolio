@@ -1,0 +1,251 @@
+{
+  "meta": {
+    "title": "Shivendra Singh Chauhan | Assistant Professor",
+    "description": "Teaching, research and publications of Shivendra Singh Chauhan, Assistant Professor, Civil Engineering.",
+    "footer": "Built with Next.js"
+  },
+  "theme": {
+    "primary": "#1e40af",
+    "accent": "#f59e0b",
+    "background": "dark",
+    "font": "modern",
+    "layout": "classic",
+    "rounded": true,
+    "effect3d": "particles",
+    "spline": ""
+  },
+  "profile": {
+    "name": "Shivendra Singh Chauhan",
+    "role": "Assistant Professor, Department of Civil Engineering",
+    "institution": "G H Raisoni Skill Tech University Nagpur",
+    "tagline": "PhD specialization in Geotechnical Engineering from MNNIT Allahabad. I teach civil engineering and guide students in geotechnical projects.",
+    "photo": "/profile.jpg",
+    "email": "shivendra.chauhan@raisoni.net",
+    "phone": "9453195871",
+    "location": "Nagpur, India",
+    "ctaText": "Get in touch",
+    "ctaLink": "#contact",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/shivendra-singh-chauhan-1a2b3c4d/"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?hl=en&user=FGfVENgAAAAJ"
+      },
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/profile/Shivendra-Singh-Chauhan"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/authid/detail.uri?authorId=59843114700"
+      },
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/channel/UCFp0mDTHxb4kmzYEI7idxOQ"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "about",
+      "type": "text",
+      "title": "About Me",
+      "visible": true,
+      "body": "I am an Assistant Professor in the Department of Civil Engineering at G H Raisoni Skill Tech University Nagpur. My PhD specialization is in Geotechnical Engineering from MNNIT Allahabad.\n\nI teach civil engineering courses and mentor students in geotechnical projects and research.",
+      "items": []
+    },
+    {
+      "id": "research",
+      "type": "tags",
+      "title": "Research Interests",
+      "visible": true,
+      "body": "",
+      "items": [
+        "Geotechnical Engineering",
+        "Soil Mechanics",
+        "Foundation Engineering",
+        "Ground Improvement Techniques",
+        "Sustainable Construction Materials",
+        "Geotechnical Laboratory"
+      ]
+    },
+    {
+      "id": "experience",
+      "type": "timeline",
+      "title": "Experience",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Assistant Professor",
+          "subtitle": "Department of Civil Engineering, G H Raisoni Skill Tech University Nagpur",
+          "period": "Present",
+          "description": "Teach civil engineering courses and guide student projects in geotechnical engineering."
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "type": "timeline",
+      "title": "Education",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "PhD in Geotechnical Engineering",
+          "subtitle": "MNNIT Allahabad",
+          "period": "",
+          "description": "Specialization in Geotechnical Engineering."
+        }
+      ]
+    },
+    {
+      "id": "courses",
+      "type": "cards",
+      "title": "Courses I Teach",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Soil Mechanics",
+          "description": "Fundamentals of soil behaviour and properties.",
+          "link": "",
+          "tags": [
+            "Civil Engineering"
+          ]
+        },
+        {
+          "title": "Advanced Soil Mechanics",
+          "description": "Advanced concepts in soil mechanics.",
+          "link": "",
+          "tags": [
+            "Civil Engineering"
+          ]
+        },
+        {
+          "title": "Foundation Engineering",
+          "description": "Design and analysis of foundations.",
+          "link": "",
+          "tags": [
+            "Civil Engineering"
+          ]
+        },
+        {
+          "title": "Geotechnical Engineering",
+          "description": "Engineering properties of earth materials and their applications.",
+          "link": "",
+          "tags": [
+            "Civil Engineering"
+          ]
+        },
+        {
+          "title": "Ground Improvement Techniques",
+          "description": "Methods for improving weak soils.",
+          "link": "",
+          "tags": [
+            "Civil Engineering"
+          ]
+        },
+        {
+          "title": "Pavement Engineering",
+          "description": "Design and maintenance of pavements.",
+          "link": "",
+          "tags": [
+            "Civil Engineering"
+          ]
+        },
+        {
+          "title": "Engineering Geology",
+          "description": "Geological principles applied to civil engineering.",
+          "link": "",
+          "tags": [
+            "Civil Engineering"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "publications",
+      "type": "list",
+      "title": "Publications",
+      "visible": true,
+      "body": "Peer-reviewed journal publications: 4 · Book chapters: 1 · Total publications: 5 · Google Scholar citations: 10 · h-index: 2 · ORCID: 0000-0002-2553-6608",
+      "items": [
+        {
+          "title": "Investigation of Mechanical Properties of Stabilized Silt-Millet Husk Ash Mixtures",
+          "subtitle": "Indian Geotechnical Journal 56, 2056–2068 (2026)",
+          "year": "2026",
+          "link": "https://doi.org/10.1007/s40098-025-01243-1"
+        },
+        {
+          "title": "Stabilizing Clayey Soil in Subgrade with Waste Ash",
+          "subtitle": "National Academy Science Letters, vol. 47, 45–49 (2024)",
+          "year": "2024",
+          "link": "https://doi.org/10.1007/s40009-023-01298-9"
+        },
+        {
+          "title": "Stabilization of Expansive Clayey Soil with Waste Ash and Terrasil for Pavement Applications",
+          "subtitle": "Nat. Acad. Sci. Lett. (2026)",
+          "year": "2026",
+          "link": "https://doi.org/10.1007/s40009-026-02168-w"
+        },
+        {
+          "title": "Mechanical and microstructural analysis of silty soil stabilized with waste brick kiln ash",
+          "subtitle": "Proceedings of the National Academy of Sciences, India Section A: Physical Sciences (2026)",
+          "year": "2026",
+          "link": "https://doi.org/10.1007/s40010-026-01040-2"
+        },
+        {
+          "title": "Enhancement in Properties of Soil Using Fly Ash and Terrasil",
+          "subtitle": "IGC 2024, Volume 2. IGC 2024. Lecture Notes in Civil Engineering, vol 708. Springer, Singapore.",
+          "year": "2024",
+          "link": "https://doi.org/10.1007/978-981-96-7862-4_6"
+        }
+      ]
+    },
+    {
+      "id": "highlights",
+      "type": "stats",
+      "title": "Highlights",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "value": "PhD",
+          "label": "Geotechnical Engineering"
+        },
+        {
+          "value": "MNNIT Allahabad",
+          "label": "Doctoral degree"
+        },
+        {
+          "value": "Civil Engineering",
+          "label": "Department"
+        },
+        {
+          "value": "4",
+          "label": "Journal publications"
+        },
+        {
+          "value": "1",
+          "label": "Book chapter"
+        },
+        {
+          "value": "10",
+          "label": "Google Scholar citations"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "title": "Contact",
+      "visible": true,
+      "body": "Happy to talk about collaborations, guest lectures and student projects.",
+      "items": []
+    }
+  ]
+}
