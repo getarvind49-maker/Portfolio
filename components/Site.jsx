@@ -3,7 +3,6 @@
 
 import Hero3D from "./Hero3D";
 import MobileNav from "./MobileNav";
-import Link from "next/link";
 
 const FONTS = {
   modern: 'ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
@@ -21,14 +20,14 @@ function safeHref(url) {
   return null;
 }
 
-function SiteLink({ href, children, className }) {
+function Link({ href, children, className }) {
   const h = safeHref(href);
   if (!h) return <span className={className}>{children}</span>;
   const external = /^https?:/i.test(h);
   return (
-    <Link className={className} href={h} {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
+    <a className={className} href={h} {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
       {children}
-    </Link>
+    </a>
   );
 }
 
@@ -70,14 +69,14 @@ function Hero({ p, t }) {
           {p.tagline && <p className="tagline">{p.tagline}</p>}
           <div className="hero-actions">
             {p.ctaText && (
-              <SiteLink className="btn btn-primary" href={p.ctaLink || "#contact"}>
+              <Link className="btn btn-primary" href={p.ctaLink || "#contact"}>
                 {p.ctaText}
-              </SiteLink>
+              </Link>
             )}
             {(p.links || []).map((l, i) => (
-              <SiteLink key={i} className="btn btn-ghost" href={l.url}>
+              <Link key={i} className="btn btn-ghost" href={l.url}>
                 {l.label}
-              </SiteLink>
+              </Link>
             ))}
           </div>
         </div>
@@ -128,7 +127,7 @@ function SectionBody({ s, p }) {
           <div className="cards">
             {items.map((it, i) => (
               <article className="card" key={i}>
-                <h3>{it.link ? <SiteLink href={it.link}>{it.title}</SiteLink> : it.title}</h3>
+                <h3>{it.link ? <Link href={it.link}>{it.title}</Link> : it.title}</h3>
                 {it.description && <p>{it.description}</p>}
                 {Array.isArray(it.tags) && it.tags.length > 0 && (
                   <ul className="tags small">
@@ -150,7 +149,7 @@ function SectionBody({ s, p }) {
             {items.map((it, i) => (
               <li key={i}>
                 <div>
-                  <strong>{it.link ? <SiteLink href={it.link}>{it.title}</SiteLink> : it.title}</strong>
+                  <strong>{it.link ? <Link href={it.link}>{it.title}</Link> : it.title}</strong>
                   {it.subtitle && <div className="muted">{it.subtitle}</div>}
                 </div>
                 {it.year && <span className="year">{it.year}</span>}
@@ -181,13 +180,13 @@ function SectionBody({ s, p }) {
             {p.email && (
               <li>
                 <span>Email</span>
-                <SiteLink href={"mailto:" + p.email}>{p.email}</SiteLink>
+                <Link href={"mailto:" + p.email}>{p.email}</Link>
               </li>
             )}
             {p.phone && (
               <li>
                 <span>Phone</span>
-                <SiteLink href={"tel:" + String(p.phone).replace(/\s+/g, "")}>{p.phone}</SiteLink>
+                <Link href={"tel:" + String(p.phone).replace(/\s+/g, "")}>{p.phone}</Link>
               </li>
             )}
             {p.location && (
@@ -199,7 +198,7 @@ function SectionBody({ s, p }) {
             {(p.links || []).map((l, i) => (
               <li key={i}>
                 <span>{l.label}</span>
-                <SiteLink href={l.url}>{l.url}</SiteLink>
+                <Link href={l.url}>{l.url}</Link>
               </li>
             ))}
           </ul>
@@ -234,14 +233,14 @@ export default function Site({ data }) {
     <div className={cls} style={style}>
       <header className="nav">
         <div className="wrap nav-inner">
-          <SiteLink href="#top" className="brand">
+          <a href="#top" className="brand">
             {p.name}
-          </SiteLink>
+          </a>
           <nav className="nav-links" aria-label="Sections">
             {sections.map((s) => (
-              <SiteLink key={s.id} href={"#" + s.id}>
+              <a key={s.id} href={"#" + s.id}>
                 {s.title}
-              </SiteLink>
+              </a>
             ))}
           </nav>
           <MobileNav sections={sections} />

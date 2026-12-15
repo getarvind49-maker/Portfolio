@@ -9,25 +9,22 @@ export default function MobileNav({ sections }) {
   return (
     <>
       <button
-        className="mobile-nav-btn"
+        className="mobile-nav-button"
         aria-label="Toggle menu"
         onClick={() => setOpen((o) => !o)}
       >
         {open ? <X size={20} strokeWidth={2} /> : <Menu size={20} strokeWidth={2} />}
       </button>
       {open && (
-        <nav className="mobile-nav" aria-label="Sections">
-          {sections.map((s) => (
-            <a
-              key={s.id}
-              href={"#" + s.id}
-              className="mobile-nav-link"
-              onClick={() => setOpen(false)}
-            >
-              {s.title}
-            </a>
-          ))}
-        </nav>
+        <div className="mobile-nav-overlay" onClick={() => setOpen(false)} aria-hidden="true">
+          <nav className="mobile-nav" aria-label="Sections">
+            {sections.map((s) => (
+              <a key={s.id} href={"#" + s.id} onClick={() => setOpen(false)}>
+                {s.title}
+              </a>
+            ))}
+          </nav>
+        </div>
       )}
     </>
   );

@@ -1,4 +1,3 @@
-
 {
   "meta": {
     "title": "Shivendra Singh Chauhan | Assistant Professor",
@@ -8,7 +7,7 @@
   "theme": {
     "primary": "#1e40af",
     "accent": "#f59e0b",
-    "background": "dark",
+    "background": "light",
     "font": "modern",
     "layout": "classic",
     "rounded": true,
@@ -19,9 +18,9 @@
     "name": "Shivendra Singh Chauhan",
     "role": "Assistant Professor, Department of Civil Engineering",
     "institution": "G H Raisoni Skill Tech University Nagpur",
-    "tagline": "PhD specialization in Geotechnical Engineering from MNNIT Allahabad. I teach civil engineering and guide students in geotechnical projects.",
+    "tagline": "PhD in Geotechnical Engineering from MNNIT Allahabad. I teach civil engineering and guide students in geotechnical research and projects.",
     "photo": "/profile.jpg",
-    "email": "shivendra.chauhan@raisoni.net",
+    "email": "shivendra.2021rce14@mnnit.ac.in",
     "phone": "9453195871",
     "location": "Nagpur, India",
     "ctaText": "Get in touch",
@@ -29,23 +28,11 @@
     "links": [
       {
         "label": "LinkedIn",
-        "url": "https://www.linkedin.com/in/shivendra-singh-chauhan-1a2b3c4d/"
+        "url": "https://www.linkedin.com/"
       },
       {
         "label": "Google Scholar",
-        "url": "https://scholar.google.com/citations?hl=en&user=FGfVENgAAAAJ"
-      },
-      {
-        "label": "ResearchGate",
-        "url": "https://www.researchgate.net/profile/Shivendra-Singh-Chauhan"
-      },
-      {
-        "label": "Scopus",
-        "url": "https://www.scopus.com/authid/detail.uri?authorId=59843114700"
-      },
-      {
-        "label": "YouTube",
-        "url": "https://www.youtube.com/channel/UCFp0mDTHxb4kmzYEI7idxOQ"
+        "url": "https://scholar.google.com/"
       }
     ]
   },
@@ -55,7 +42,7 @@
       "type": "text",
       "title": "About Me",
       "visible": true,
-      "body": "I am an Assistant Professor in the Department of Civil Engineering at G H Raisoni Skill Tech University Nagpur. My PhD specialization is in Geotechnical Engineering from MNNIT Allahabad.\n\nI teach civil engineering courses and mentor students in geotechnical projects and research.",
+      "body": "I am an Assistant Professor in the Department of Civil Engineering at G H Raisoni Skill Tech University, Nagpur. I completed my PhD in Geotechnical Engineering from Motilal Nehru National Institute of Technology (MNNIT), Allahabad, with a thesis on stabilization of soils using waste ash, admixtures, and geotextiles including microstructural analysis.\n\nI teach civil engineering courses and mentor students in geotechnical research, laboratory work, and final-year projects.",
       "items": []
     },
     {
@@ -66,11 +53,12 @@
       "body": "",
       "items": [
         "Geotechnical Engineering",
-        "Soil Mechanics",
-        "Foundation Engineering",
-        "Ground Improvement Techniques",
-        "Sustainable Construction Materials",
-        "Geotechnical Laboratory"
+        "Soil Stabilization",
+        "Waste Ash and Admixtures",
+        "Geotextiles",
+        "Microstructural Analysis",
+        "Pile Foundations",
+        "Seismic Response of Structures"
       ]
     },
     {
@@ -84,7 +72,7 @@
           "title": "Assistant Professor",
           "subtitle": "Department of Civil Engineering, G H Raisoni Skill Tech University Nagpur",
           "period": "Present",
-          "description": "Teach civil engineering courses and guide student projects in geotechnical engineering."
+          "description": "Teaching civil engineering courses and guiding student projects in geotechnical engineering."
         }
       ]
     },
@@ -96,10 +84,22 @@
       "body": "",
       "items": [
         {
-          "title": "PhD in Geotechnical Engineering",
-          "subtitle": "MNNIT Allahabad",
-          "period": "",
-          "description": "Specialization in Geotechnical Engineering."
+          "title": "Ph.D. in Geotechnical Engineering",
+          "subtitle": "Department of Civil Engineering, Motilal Nehru National Institute of Technology (MNNIT), Allahabad",
+          "period": "2021 – 2026",
+          "description": "CGPA: 8.25. Thesis: Stabilization of Soils using Waste Ash, Admixtures, and Geotextiles including Microstructural Analysis. Supervisor: Prof. Kumar Venkatesh."
+        },
+        {
+          "title": "M.Tech in Geotechnical Engineering",
+          "subtitle": "National Institute of Technology Agartala, Tripura, India",
+          "period": "2020",
+          "description": "CGPA: 8.32. Dissertation: Experimental Investigation of Influence of SPSI on Structure Supported on Pile Foundation - A Shake Table Study."
+        },
+        {
+          "title": "B.Tech in Civil Engineering",
+          "subtitle": "Chhattisgarh Swami Vivekanand Technical University, Bhilai, Chattisgarh, India",
+          "period": "2018",
+          "description": "CGPA: 8.54."
         }
       ]
     },
@@ -111,46 +111,28 @@
       "body": "",
       "items": [
         {
-          "title": "Soil Mechanics",
-          "description": "Fundamentals of soil behaviour and properties.",
+          "title": "Geotechnical Engineering",
+          "description": "Soil mechanics, foundation engineering and ground improvement techniques.",
           "link": "",
-          "tags": ["Civil Engineering"]
+          "tags": [
+            "Civil Engineering"
+          ]
         },
         {
-          "title": "Advanced Soil Mechanics",
-          "description": "Advanced concepts in soil mechanics.",
+          "title": "Soil Stabilization",
+          "description": "Improving soil properties using waste ash, admixtures and geotextiles.",
           "link": "",
-          "tags": ["Civil Engineering"]
+          "tags": [
+            "Civil Engineering"
+          ]
         },
         {
           "title": "Foundation Engineering",
-          "description": "Design and analysis of foundations.",
+          "description": "Pile foundations, shallow foundations and seismic response of structures.",
           "link": "",
-          "tags": ["Civil Engineering"]
-        },
-        {
-          "title": "Geotechnical Engineering",
-          "description": "Engineering properties of earth materials and their applications.",
-          "link": "",
-          "tags": ["Civil Engineering"]
-        },
-        {
-          "title": "Ground Improvement Techniques",
-          "description": "Methods for improving weak soils.",
-          "link": "",
-          "tags": ["Civil Engineering"]
-        },
-        {
-          "title": "Pavement Engineering",
-          "description": "Design and maintenance of pavements.",
-          "link": "",
-          "tags": ["Civil Engineering"]
-        },
-        {
-          "title": "Engineering Geology",
-          "description": "Geological principles applied to civil engineering.",
-          "link": "",
-          "tags": ["Civil Engineering"]
+          "tags": [
+            "Civil Engineering"
+          ]
         }
       ]
     },
@@ -159,37 +141,19 @@
       "type": "list",
       "title": "Publications",
       "visible": true,
-      "body": "Peer-reviewed journal publications: 4 · Book chapters: 1 · Total publications: 5 · Google Scholar citations: 10 · h-index: 2 · ORCID: 0000-0002-2553-6608",
+      "body": "",
       "items": [
         {
-          "title": "Investigation of Mechanical Properties of Stabilized Silt-Millet Husk Ash Mixtures",
-          "subtitle": "Indian Geotechnical Journal 56, 2056–2068 (2026)",
+          "title": "Stabilization of Soils using Waste Ash, Admixtures, and Geotextiles including Microstructural Analysis",
+          "subtitle": "Ph.D. Thesis, MNNIT Allahabad",
           "year": "2026",
-          "link": "https://doi.org/10.1007/s40098-025-01243-1"
+          "link": ""
         },
         {
-          "title": "Stabilizing Clayey Soil in Subgrade with Waste Ash",
-          "subtitle": "National Academy Science Letters, vol. 47, 45–49 (2024)",
-          "year": "2024",
-          "link": "https://doi.org/10.1007/s40009-023-01298-9"
-        },
-        {
-          "title": "Stabilization of Expansive Clayey Soil with Waste Ash and Terrasil for Pavement Applications",
-          "subtitle": "National Academy Science Letters (2026)",
-          "year": "2026",
-          "link": "https://doi.org/10.1007/s40009-026-02168-w"
-        },
-        {
-          "title": "Mechanical and microstructural analysis of silty soil stabilized with waste brick kiln ash",
-          "subtitle": "Proceedings of the National Academy of Sciences, India Section A: Physical Sciences (2026)",
-          "year": "2026",
-          "link": "https://doi.org/10.1007/s40010-026-01040-2"
-        },
-        {
-          "title": "Enhancement in Properties of Soil Using Fly Ash and Terrasil",
-          "subtitle": "IGC 2024, Volume 2. Lecture Notes in Civil Engineering, vol. 708. Springer, Singapore.",
-          "year": "2024",
-          "link": "https://doi.org/10.1007/978-981-96-7862-4_6"
+          "title": "Experimental Investigation of Influence of SPSI on Structure Supported on Pile Foundation - A Shake Table Study",
+          "subtitle": "M.Tech Dissertation, NIT Agartala",
+          "year": "2020",
+          "link": ""
         }
       ]
     },
@@ -201,28 +165,20 @@
       "body": "",
       "items": [
         {
-          "value": "PhD",
-          "label": "Geotechnical Engineering"
+          "value": "Ph.D.",
+          "label": "Geotechnical Engineering, MNNIT Allahabad"
         },
         {
-          "value": "MNNIT Allahabad",
-          "label": "Doctoral degree"
+          "value": "8.25",
+          "label": "Ph.D. CGPA"
         },
         {
-          "value": "Civil Engineering",
-          "label": "Department"
+          "value": "8.32",
+          "label": "M.Tech CGPA"
         },
         {
-          "value": "4",
-          "label": "Journal publications"
-        },
-        {
-          "value": "1",
-          "label": "Book chapter"
-        },
-        {
-          "value": "10",
-          "label": "Google Scholar citations"
+          "value": "8.54",
+          "label": "B.Tech CGPA"
         }
       ]
     },
@@ -231,7 +187,7 @@
       "type": "contact",
       "title": "Contact",
       "visible": true,
-      "body": "Happy to talk about collaborations, guest lectures and student projects.",
+      "body": "Happy to talk about research collaborations, guest lectures and student projects.",
       "items": []
     }
   ]
