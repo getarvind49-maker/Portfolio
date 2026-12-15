@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Shivendra Singh Chauhan | Assistant Professor",
-    "description": "Teaching, research and publications of Shivendra Singh Chauhan, Assistant Professor, Civil Engineering.",
+    "title": "Dr. Ananya Rao | Associate Professor",
+    "description": "Teaching, research and publications of Dr. Ananya Rao.",
     "footer": "Built with Next.js"
   },
   "theme": {
@@ -11,18 +11,18 @@
     "font": "modern",
     "layout": "classic",
     "rounded": true,
-    "effect3d": "particles",
+    "effect3d": "none",
     "spline": ""
   },
   "profile": {
-    "name": "Shivendra Singh Chauhan",
-    "role": "Assistant Professor, Department of Civil Engineering",
-    "institution": "G H Raisoni Skill Tech University Nagpur",
-    "tagline": "PhD in Geotechnical Engineering from MNNIT Allahabad. I teach civil engineering and guide students in geotechnical research and projects.",
-    "photo": "/profile.jpg",
-    "email": "shivendra.2021rce14@mnnit.ac.in",
-    "phone": "9453195871",
-    "location": "Nagpur, India",
+    "name": "Dr. Ananya Rao",
+    "role": "Associate Professor, Computer Science",
+    "institution": "Your College Name",
+    "tagline": "I teach data structures and machine learning, and I help students turn ideas into working projects.",
+    "photo": "",
+    "email": "ananya.rao@example.edu",
+    "phone": "",
+    "location": "Bengaluru, India",
     "ctaText": "Get in touch",
     "ctaLink": "#contact",
     "links": [
@@ -42,7 +42,7 @@
       "type": "text",
       "title": "About Me",
       "visible": true,
-      "body": "I am an Assistant Professor in the Department of Civil Engineering at G H Raisoni Skill Tech University, Nagpur. I completed my PhD in Geotechnical Engineering from Motilal Nehru National Institute of Technology (MNNIT), Allahabad, with a thesis on stabilization of soils using waste ash, admixtures, and geotextiles including microstructural analysis.\n\nI teach civil engineering courses and mentor students in geotechnical research, laboratory work, and final-year projects.",
+      "body": "I have 12 years of teaching experience in undergraduate and postgraduate computer science. My classes focus on hands-on learning: every concept is followed by a small project.\n\nOutside the classroom I mentor student teams for hackathons and coordinate the department's AI club.",
       "items": []
     },
     {
@@ -52,13 +52,10 @@
       "visible": true,
       "body": "",
       "items": [
-        "Geotechnical Engineering",
-        "Soil Stabilization",
-        "Waste Ash and Admixtures",
-        "Geotextiles",
-        "Microstructural Analysis",
-        "Pile Foundations",
-        "Seismic Response of Structures"
+        "Machine Learning",
+        "AI in Education",
+        "Natural Language Processing",
+        "Learning Analytics"
       ]
     },
     {
@@ -69,10 +66,16 @@
       "body": "",
       "items": [
         {
+          "title": "Associate Professor",
+          "subtitle": "Your College Name",
+          "period": "2019 - Present",
+          "description": "Teach Machine Learning and Data Structures; coordinate final-year projects."
+        },
+        {
           "title": "Assistant Professor",
-          "subtitle": "Department of Civil Engineering, G H Raisoni Skill Tech University Nagpur",
-          "period": "Present",
-          "description": "Teaching civil engineering courses and guiding student projects in geotechnical engineering."
+          "subtitle": "Previous College",
+          "period": "2013 - 2019",
+          "description": "Taught programming in C, Java and Python to first- and second-year students."
         }
       ]
     },
@@ -84,22 +87,16 @@
       "body": "",
       "items": [
         {
-          "title": "Ph.D. in Geotechnical Engineering",
-          "subtitle": "Department of Civil Engineering, Motilal Nehru National Institute of Technology (MNNIT), Allahabad",
-          "period": "2021 – 2026",
-          "description": "CGPA: 8.25. Thesis: Stabilization of Soils using Waste Ash, Admixtures, and Geotextiles including Microstructural Analysis. Supervisor: Prof. Kumar Venkatesh."
-        },
-        {
-          "title": "M.Tech in Geotechnical Engineering",
-          "subtitle": "National Institute of Technology Agartala, Tripura, India",
-          "period": "2020",
-          "description": "CGPA: 8.32. Dissertation: Experimental Investigation of Influence of SPSI on Structure Supported on Pile Foundation - A Shake Table Study."
-        },
-        {
-          "title": "B.Tech in Civil Engineering",
-          "subtitle": "Chhattisgarh Swami Vivekanand Technical University, Bhilai, Chattisgarh, India",
+          "title": "Ph.D. in Computer Science",
+          "subtitle": "University Name",
           "period": "2018",
-          "description": "CGPA: 8.54."
+          "description": "Thesis on adaptive learning systems."
+        },
+        {
+          "title": "M.Tech in Computer Science",
+          "subtitle": "University Name",
+          "period": "2012",
+          "description": ""
         }
       ]
     },
@@ -111,27 +108,29 @@
       "body": "",
       "items": [
         {
-          "title": "Geotechnical Engineering",
-          "description": "Soil mechanics, foundation engineering and ground improvement techniques.",
+          "title": "Machine Learning",
+          "description": "Supervised and unsupervised learning with weekly Python labs.",
           "link": "",
           "tags": [
-            "Civil Engineering"
+            "B.Tech",
+            "Semester 6"
           ]
         },
         {
-          "title": "Soil Stabilization",
-          "description": "Improving soil properties using waste ash, admixtures and geotextiles.",
+          "title": "Data Structures",
+          "description": "Arrays to graphs, taught through visual problem solving.",
           "link": "",
           "tags": [
-            "Civil Engineering"
+            "B.Tech",
+            "Semester 3"
           ]
         },
         {
-          "title": "Foundation Engineering",
-          "description": "Pile foundations, shallow foundations and seismic response of structures.",
+          "title": "AI Tools for Teachers",
+          "description": "A faculty workshop on using AI assistants in everyday teaching.",
           "link": "",
           "tags": [
-            "Civil Engineering"
+            "Workshop"
           ]
         }
       ]
@@ -144,15 +143,15 @@
       "body": "",
       "items": [
         {
-          "title": "Stabilization of Soils using Waste Ash, Admixtures, and Geotextiles including Microstructural Analysis",
-          "subtitle": "Ph.D. Thesis, MNNIT Allahabad",
-          "year": "2026",
+          "title": "Personalised Feedback with Large Language Models in Programming Courses",
+          "subtitle": "International Conference on Computing Education",
+          "year": "2025",
           "link": ""
         },
         {
-          "title": "Experimental Investigation of Influence of SPSI on Structure Supported on Pile Foundation - A Shake Table Study",
-          "subtitle": "M.Tech Dissertation, NIT Agartala",
-          "year": "2020",
+          "title": "Predicting Student Drop-out with Learning Analytics",
+          "subtitle": "Journal of Educational Technology",
+          "year": "2022",
           "link": ""
         }
       ]
@@ -165,20 +164,20 @@
       "body": "",
       "items": [
         {
-          "value": "Ph.D.",
-          "label": "Geotechnical Engineering, MNNIT Allahabad"
+          "value": "12+",
+          "label": "Years teaching"
         },
         {
-          "value": "8.25",
-          "label": "Ph.D. CGPA"
+          "value": "1500+",
+          "label": "Students taught"
         },
         {
-          "value": "8.32",
-          "label": "M.Tech CGPA"
+          "value": "15",
+          "label": "Research papers"
         },
         {
-          "value": "8.54",
-          "label": "B.Tech CGPA"
+          "value": "40",
+          "label": "Projects guided"
         }
       ]
     },
@@ -187,7 +186,7 @@
       "type": "contact",
       "title": "Contact",
       "visible": true,
-      "body": "Happy to talk about research collaborations, guest lectures and student projects.",
+      "body": "Happy to talk about collaborations, guest lectures and student projects.",
       "items": []
     }
   ]

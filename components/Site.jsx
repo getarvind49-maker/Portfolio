@@ -2,7 +2,6 @@
 // Edit content/site.json to change text, sections, order, colours and layout.
 
 import Hero3D from "./Hero3D";
-import MobileNav from "./MobileNav";
 
 const FONTS = {
   modern: 'ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
@@ -243,7 +242,6 @@ export default function Site({ data }) {
               </a>
             ))}
           </nav>
-          <MobileNav sections={sections} />
         </div>
       </header>
       <div className="page">
